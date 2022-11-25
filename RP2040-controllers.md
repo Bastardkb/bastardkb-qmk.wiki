@@ -8,7 +8,7 @@ These boards are designed to be a drop-in replacement for keyboards wanting an u
 
 They are using the [RP2040 microcontroller chip](https://www.raspberrypi.com/products/rp2040/) designed by [Raspberry Pi](https://www.raspberrypi.com/), which features dual M0+ processors at up to 133MHz
 
-## Compatibility table
+## Compatibility
 
 Controller | Compatible | Flash size | Vbus detection | Notes
 ---------- | ---------- | ---------- | -------------- | -----
