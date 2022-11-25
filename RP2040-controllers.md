@@ -21,7 +21,7 @@ Controller | Compatible | Flash size | Vbus detection | Notes
 
 ## Firmware compatibility
 
-All controllers above marked as pin-compatible should be compatible out-of-the-box with the [Bastard Keyboard firmwares](https://github.com/bastardkb/bastardkb-qmk/releases) targeting the Splinky v3, _ie._ `splinky_3` firmwares.
+All controllers above marked as pin-compatible, and using the same second-stage bootloader as the Splinky) should be compatible out-of-the-box with the [Bastard Keyboard firmwares](https://github.com/bastardkb/bastardkb-qmk/releases) targeting the Splinky v3, _ie._ `splinky_3` firmwares.
 
 ### Bootloader
 
