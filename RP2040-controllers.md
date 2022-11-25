@@ -10,8 +10,8 @@ They are using the [RP2040 microcontroller chip](https://www.raspberrypi.com/pro
 
 ## Pinout compatibility
 
-Controller | Compatible | Flash size | Vbus detection | Notes
----------- | ---------- | ---------- | -------------- | -----
+Controller | Pin-compatible | Flash size | Vbus detection | Notes
+---------- | -------------- | ---------- | -------------- | -----
 [0xB2 Splinky](https://github.com/plut0nium/0xB2/) | Yes | Up to 16MB | Yes | Included in [Bastard Keyboards](https://bastardkb.com) kits
 [Elite-Pi](https://docs.keeb.io/elite-pi-guide) | Yes | 16MB | Yes |
 [Liatris](https://splitkb.com/products/liatris) | Unsure (not tested yet) | 16MB | Yes | By [splitkb.com](https://splitkb.com). Not available yet.
