@@ -19,6 +19,10 @@ Controller | Compatible | Flash size | Vbus detection | Notes
 [SparkFun Pro Micro - RP2040](https://www.sparkfun.com/products/18288) | No* (correct pinout, but no bottom row) | 16MB | No | The QWIIC connector causes tolerance issues with the BKB adapter
 [Adafruit KB2040 - RP2040 Kee Boar Driver](https://www.adafruit.com/product/5302) | No (different pinout) | 8MB | No |
 
+## Firmware compatibility
+
+All controllers above marked as pin-compatible should be compatible out-of-the-box with the [Bastard Keyboard firmwares](https://github.com/bastardkb/bastardkb-qmk/releases) targeting the Splinky v3, _ie._ `splinky_3` firmwares.
+
 ## USB-C port compatibility
 
 For the USB-C port to align perfectly in the Bastard Keyboard cases, the controller needs to use a USB-C connector of specific dimensions, otherwise it might be slightly offset on the Z axis.
