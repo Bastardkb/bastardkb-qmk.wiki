@@ -13,7 +13,7 @@ They are using the [RP2040 microcontroller chip](https://www.raspberrypi.com/pro
 Controller | Pin-compatible | Flash size | Vbus detection | Notes
 ---------- | -------------- | ---------- | -------------- | -----
 [0xB2 Splinky](https://github.com/plut0nium/0xB2/) | Yes | _varies_ (up to 16MB) | Yes | Included in [Bastard Keyboards](https://bastardkb.com) kits
-[Elite-Pi](https://docs.keeb.io/elite-pi-guide) | Yes | 16MB | Yes |
+[Elite-Pi](https://docs.keeb.io/elite-pi-guide) | Yes | 2MB | Yes |
 [Sea-picro](https://github.com/joshajohnson/sea-picro) | Yes | 16MB | Yes | [One-button Reset / Bootloader circuit](https://github.com/joshajohnson/sea-picro#one-button-reset--bootloader-circuit)
 [Frood](https://github.com/piit79/Frood) | Unconfirmed (not tested yet) | 2MB | Yes |
 [Liatris](https://splitkb.com/products/liatris) | Unconfirmed (not tested yet) | 16MB | Yes | Also with a One-button Reset / Bootloader circuit. Not available yet.
