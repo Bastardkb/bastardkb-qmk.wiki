@@ -19,6 +19,7 @@ Controller | Pin-compatible | Flash size | Vbus detection | Notes
 [Liatris](https://splitkb.com/products/liatris) | Unconfirmed (not tested yet) | 16MB | Yes | Also with a One-button Reset / Bootloader circuit. Not available yet.
 [SparkFun Pro Micro - RP2040](https://www.sparkfun.com/products/18288) | No* (correct pinout, but no bottom row) | 16MB | No | The QWIIC connector causes tolerance issues with the BKB adapter, and the reset buttons collide with the pin headers
 [Adafruit KB2040 - RP2040 Kee Boar Driver](https://www.adafruit.com/product/5302) | No (different pinout) | 8MB | No |
+[Blok](https://peg.software/docs/blok) | No (different pinout, namely i2c pins) | 16MB | Unspecified |
 
 ## Firmware compatibility
 
